@@ -1,4 +1,3 @@
-# Unity中的光照模型
 ## 标准光照模型
 标准光照模型只关注直接光照
 标准光照模型将进入摄像机的光纤分成四个部分：Emissive, Specular, Diffuse, Ambient。我们在Shader中处理光照的时候，（大概）不需要对Ambient和Emissive进行什么处理，直接读取数值即可；但是Specular和Diffuse需要一些计算处理。
